@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "891222434176",
+    "project_id": "yourai-97d3a",
+    "storage_bucket": "yourai-97d3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891222434176:android:1dbc0743cb35c8e5e66165",
+        "android_client_info": {
+          "package_name": "com.yourai.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "891222434176-vv5usdscut3mjrt3kflsieep722fqndv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourai.app",
+            "certificate_hash": "6a3f0148763049cc9cda01767cbdaf910624976a"
+          }
+        },
+        {
+          "client_id": "891222434176-ieb2iq09enkbgk63iqeqsl812bfga933.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-zh7tQ1vFE1hjFbjlGQWty0ZvS-zz258"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "891222434176-ieb2iq09enkbgk63iqeqsl812bfga933.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
